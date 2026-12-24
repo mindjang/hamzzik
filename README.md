@@ -1,6 +1,6 @@
 # 햄찍이 (Hamzzik) 🐹
 
-![햄찍이](preview.png)
+[![햄찍이](docs/og.png)](https://mindjang.github.io/hamzzik/)
 
 내 컴퓨터 화면을 자유롭게 돌아다니며 노는 작은 햄스터예요. 말끝마다 "찍!" 해서 햄**찍**이예요.
 

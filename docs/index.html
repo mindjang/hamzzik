@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>햄찍이 🐹 화면에서 노는 작은 햄스터</title>
+<meta name="description" content="쓰다듬으면 친해지고, 터널도 타고, 풍선 타고 놀러 와요. 윈도우 컴퓨터에서 무료로 데려가세요, 찍!">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="햄찍이">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:url" content="https://mindjang.github.io/hamzzik/">
+<meta property="og:title" content="햄찍이 🐹 화면에서 노는 작은 햄스터">
+<meta property="og:description" content="쓰다듬으면 친해지고, 터널도 타고, 풍선 타고 놀러 와요. 윈도우 컴퓨터에서 무료로 데려가세요, 찍!">
+<meta property="og:image" content="https://mindjang.github.io/hamzzik/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="터널에서 놀고 풍선을 타고 내려오는 햄찍이들">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="icon.png">
+<style>
+:root { color-scheme: light; --ink: #5a3820; --soft: #855a38; --line: #e2b57f; --floor: #f4cf9f; --pink: #c93d5e; }
+* { box-sizing: border-box; }
+body { margin: 0; color: var(--ink); background: #fff3e2; font: 17px/1.7 "Pretendard", "Apple SD Gothic Neo", "Malgun Gothic", sans-serif; word-break: keep-all; }
+main { max-width: 720px; margin: 0 auto; padding: 48px 20px 32px; }
+header { text-align: center; }
+header img { width: 190px; height: auto; }
+h1 { font-size: clamp(48px, 13vw, 76px); line-height: 1.1; margin: 12px 0 8px; letter-spacing: -.02em; }
+header p { text-wrap: balance; font-size: 20px; margin: 0 0 28px; color: var(--soft); }
+.get { display: inline-block; padding: 15px 34px; border-radius: 999px; background: var(--pink); color: #fff; font-size: 19px; font-weight: 700; text-decoration: none; }
+.get:hover { background: #ad2f4e; } a:focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; }
+.note { font-size: 15px; margin: 14px 0 0; }
+.play { display: block; width: 100%; height: auto; border-radius: 20px; margin: 44px 0 8px; }
+h2 { font-size: 24px; margin: 44px 0 8px; } dl { margin: 0; } dt { font-weight: 700; margin-top: 14px; } dd { margin: 0; color: var(--soft); }
+a { color: #a62f4c; } small, footer { font-size: 15px; color: var(--soft); }
+.floor { height: 118px; background: linear-gradient(transparent 76px, var(--line) 76px 80px, var(--floor) 80px); overflow: hidden; position: relative; }
+.walk { position: absolute; left: 0; bottom: 34px; width: 112px; height: 76px; background: url(walk.png) 0 0 / 448px 76px; animation: step .73s steps(4) infinite, go 26s linear infinite; }
+@keyframes step { to { background-position-x: -448px; } }
+@keyframes go { from { transform: translateX(-120px); } to { transform: translateX(100vw); } }
+@media (prefers-reduced-motion: reduce) { .walk { animation: none; left: calc(50% - 56px); } }
+</style>
+</head>
+<body>
+<main>
+<header>
+<img src="hello.png" alt="손을 흔드는 햄찍이">
+<h1>햄찍이</h1>
+<p>내 컴퓨터 화면에서 노는 작은 햄스터</p>
+<a class="get" href="https://github.com/mindjang/hamzzik/releases/latest/download/Hamzzik.exe">햄찍이 데려오기</a>
+<p class="note">윈도우 10·11용 · 무료 · 설치 없이 실행 · 휴대폰에서는 안 돼요</p>
+</header>
+<img class="play" src="play.png" alt="터널, 풍선, 해바라기씨와 함께 노는 햄찍이들">
+<h2>같이 노는 법</h2>
+<dl>
+<dt>살살 쓰다듬기</dt><dd>친해지면 먼저 달려오고, 마우스 옆에서 낮잠도 자요.</dd>
+<dt>꾹 눌러 들어 올리기</dt><dd>대롱대롱 흔들리다가, 놓으면 폴짝 내려앉아요.</dd>
+<dt>우클릭하기</dt><dd>해바라기씨도 주고, 모자와 성격과 이름도 골라 줄 수 있어요.</dd>
+<dt>친구 부르기</dt><dd>다섯 마리까지 풍선을 타고 놀러 와요. 술래잡기도 하고 터널도 같이 타요.</dd>
+</dl>
+<h2>처음 켤 때</h2>
+<p>파란 "Windows의 PC 보호" 창이 뜰 수 있어요. 아직 개발자 서명이 없는 파일이라 그래요. 이 페이지에서 받은 파일이 맞다면 <b>추가 정보 → 실행</b>을 누르면 켜져요. 끌 때는 시계 옆 햄스터 아이콘을 우클릭하고 <b>모두 종료</b>를 누르세요.</p>
+<h2 id="privacy">개인정보</h2>
+<p>햄찍이는 개인정보를 모으거나 보내지 않아요. 햄스터의 이름, 친밀도, 모자 같은 기록은 내 컴퓨터에만 저장돼요. 인터넷은 새 버전이 있는지 하루에 한 번 GitHub에 확인할 때와, 직접 업데이트를 누를 때만 써요. 이때 GitHub에는 보통의 웹 접속처럼 IP 주소가 전달될 수 있어요.</p>
+<p>햄찍이는 창 위를 걷고 마우스를 따라다니려고 창의 위치, 마우스의 움직임, 컴퓨터를 쓰지 않은 시간을 읽어요. 이 정보는 저장하거나 보내지 않고, 키보드로 무엇을 입력하는지는 읽지 않아요.</p>
+<footer><a href="https://github.com/mindjang/hamzzik/issues">궁금한 점이나 문제 알리기</a></footer>
+</main>
+<div class="floor" aria-hidden="true"><div class="walk"></div></div>
+</body>
+</html>
